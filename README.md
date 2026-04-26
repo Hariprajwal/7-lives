@@ -13,7 +13,7 @@ This a project aimed to bring the past 7 lives of yourself with basic details he
 # 🕵️‍♂️ 7-Lives  
 ### Discover Your Hidden History
 
-**7-Lives** is a creative, entertainment-focused web application that generates a fictional history of your **seven past lives**. Designed for curiosity, storytelling, and social sharing, it transforms simple user input into engaging identity narratives—ranging from ancient civilizations to futuristic timelines.
+**7-Lives** is a creative, entertainment-focused web application that generates a  history of your **seven past lives**. Designed for curiosity, storytelling, and social sharing, it transforms simple user input into engaging identity narratives—ranging from ancient civilizations to futuristic timelines.
 
 ---
 
